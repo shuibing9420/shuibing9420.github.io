@@ -28,7 +28,15 @@ social: true  # includes social icons at the bottom of the page
 
 Dr. Shuibing He is a Tenured Full Professor in the [College of Computer Science
 and Technology](http://www.en.cs.zju.edu.cn/) at [Zhejiang University
-(ZJU)](https://www.zju.edu.cn/english/), where he leads the Intelligent Storage and Computing Systems (ISCS) Laboratory. He has been selected as a National High-Level Leading Talent in Science and Technology Innovation and serves as Chief Scientist of a National Key Research and Development Program project. He also serves as Deputy Director of the Zhejiang Key Laboratory of Big Data Intelligent Computing, and Deputy Director of the Institute of Computer Architecture and Brain‑Computer Engineering at ZJU.
+(ZJU)](https://www.zju.edu.cn/english/), where he leads the Intelligent Storage
+and Computing Systems (ISCS) Laboratory. He has been selected as a National
+High-Level Leading Talent in Science and Technology Innovation and serves as
+Chief Scientist of a National Key Research and Development Program project. He
+also serves as Deputy Director of the Zhejiang Key Laboratory of Big Data
+Intelligent Computing and the Institute of Computer Architecture and
+Brain‑Computer Engineering, and Head of the Heterogeneous Computing
+Infrastructure Research Center under the National AI Industry-Education
+Integration Innovation Platform, ZJU.
 
 <!-- Dr. He received his Ph.D. in
 Computer System Architecture from Huazhong University of Science and Technology
@@ -42,8 +50,8 @@ January 2010 to October 2015, an Associate Professor from November 2015 to May
 
 
 Driven by the vision of building next-generation AI infrastructure, his research
-spans data-centric architecture, AI systems, and storage systems. Focusing on
-novel computing architectures, emerging storage media, and hardware-software co-design, he aims to
+spans data-centric architecture, AI systems, memory and storage systems. Focusing on
+novel computing architectures, emerging memory and storage media, and hardware-software co-design, he aims to
 break through the 'memory and storage walls' in large-scale AI computing.
 
 Dr. He has been granted over 30 research projects from various sources,
@@ -63,7 +71,7 @@ academic community. He serves as an Associate Editor for IEEE Transactions on
 Computers (TC) and IEEE Transactions on Parallel and Distributed Systems (TPDS),
 and as an Editor for CCF Transactions on High Performance Computing (THPC). He
 has held key roles in academic conferences, including Program Chair for NAS2024,
-General Chair for ChinaSys2024, and Program Committee member for ISCA, HPCA, EuroSys,
+General Chair for ChinaSys2024, and Program Committee member for OSDI, ISCA, HPCA, EuroSys,
 AAAI, ICDCS, SRDS, ICPP, IPDPS, and CLUSTER.
 
 His work has been recognized with numerous honors and awards, such as the
