@@ -11,9 +11,6 @@ profile:
   address: >
     <p class="bref" align="center"> <strong>heshuibing [at] zju.edu.cn</strong></p>
     
-    
-    
-
 news: true  # includes a list of news items
 selected_papers: true # includes a list of papers marked as "selected={true}"
 service: true
@@ -25,7 +22,7 @@ Technology](http://www.en.cs.zju.edu.cn/) at [Zhejiang University
 (ZJU)](https://www.zju.edu.cn/english/), where he leads the Intelligent Storage
 and Computing Systems (ISCS) Laboratory. He is a National High-Level Leading
 Talent in Science and Technology Innovation and serves as Chief Scientist of a
-National Key Research and Development Program project. 
+National Key Research and Development Program project.
 
 He also serves as Deputy Director of the Zhejiang Key Laboratory of Big Data
 Intelligent Computing and the Institute of Computer Architecture and
@@ -44,7 +41,7 @@ including the National Science Foundation of China, the Key Project of the
 National Natural Science Foundation of China‑Regional Innovation Development
 Joint Fund, the National Key Research and Development Program, Major Projects of
 Zhejiang Province, and industry partners including Alibaba, Huawei, Ant Group,
-Sugon, H3C, Inspur, and Baidu. 
+Sugon, H3C, and Inspur.
 
 He has published more than 100 research papers, including nearly 60 papers in
 CCF-A-ranked conferences and journals. His publications have appeared in leading
@@ -57,7 +54,7 @@ and *IEEE Transactions on Parallel and Distributed Systems (TPDS)*, and as an
 Editor of *CCF Transactions on High Performance Computing (THPC)*. He has served
 as Program Chair of NAS 2024 and General Chair of ChinaSys 2024. He has also
 served on the Technical Program Committees of leading international conferences,
-including OSDI, ISCA, HPCA, EuroSys, AAAI, ICDCS.
+including OSDI, ISCA, HPCA, and EuroSys.
 
 He serves as Convener of the Intelligent Computing Cluster Subgroup of the
 National Working Group on Intelligent Computing Standardization, contributing to
@@ -71,13 +68,9 @@ Pioneering Science and Technology (2025), First Prize for Invention and
 Entrepreneurship Achievements, China Invention Association (2025), Computing
 Power China Annual Breakthrough Achievement Award (2025)
 
-Dr. He is committed to mentoring the next generation of computer systems
-researchers and fostering a collaborative research environment that bridges
-fundamental systems research and practical AI infrastructure. His students have
-achieved outstanding results in the ASC Student Supercomputer Challenge and the
-National University Information Storage Technology Competition. His group
-members have also received the ACM ChinaSys and Zhejiang University Excellent
-Doctoral Dissertation Awards. Several alumni have been recognized through
-competitive industry talent programs, including the Ant Star Program and Tencent
-Azure Cloud Program.
-
+His students have achieved outstanding results in the ASC Student Supercomputer
+Challenge and the National University Information Storage Technology
+Competition. His group members have also received the ACM ChinaSys and Zhejiang
+University Excellent Doctoral Dissertation Awards. Several alumni have been
+recognized through competitive industry talent programs, including the Ant Star
+Program and Tencent Azure Cloud Program.
