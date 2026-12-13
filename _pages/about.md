@@ -45,7 +45,7 @@ Sugon, H3C, and Inspur.
 
 He has published more than 100 research papers, including nearly 60 papers in
 CCF-A-ranked conferences and journals. His publications have appeared in leading
-venues such as FAST, ASPLOS, MICRO, HPCA, EuroSys, ATC, SC, VLDB, TOCS, TC,
+venues such as FAST, ASPLOS, MICRO, HPCA, EuroSys, ATC, SC, SIGMOD, VLDB, TOCS, TC,
 TPDS, TOS, and TKDE. Open-source software and research artifacts from his group
 are available at  [ISCS-ZJU-code](https://github.com/ISCS-ZJU).
 
