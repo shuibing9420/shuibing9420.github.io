@@ -13,6 +13,11 @@ nav_order: 4
 - Editor, CCF Transactions on High Performance Computing (THPC, SCI, 2024)
   
 ##### **Organizing Committee**
+- Chair, The CCF-TCIST Outreach Forum at Zhejiang University, November 27, 2026, Hangzhou, Zhejiang, China.
+- Chair, The Outstanding PhD Research Forum at CCF ChinaStorage Conference, October 27, 2025, Wuhan, Hubei, China.
+- General Chair, The Forum of Storage and Computing Technology for AI Systems at CNCC25, October 24, 2025, Harbin, Shenyang, China.
+- General Chair, The Forum of Storage and Computing Technology for LLMs at
+  CNCC24, October 25, 2024, Hengdian, Zhejiang, China.
 - Program Chair, The 17th IEEE International Conference on Networking,
   Architecture, and Storage (NAS), 2024, Guangzhou, China.
 - General Chair, The 26th ChinaSys Workshop (ChinaSys26th), 2024, Hangzhou, Zhejiang, China.
@@ -27,6 +32,16 @@ nav_order: 4
 - Ph.D. Student Forum Chair, The 1st Alibaba Cloud and CCF Information Storage Workshop, April 14, 2018, Shanghai Jiao Tong University, Shanghai, China.
 
 ##### **Program Committee** 
+- The 21st USENIX Symposium on Operating Systems Design and Implementation (OSDI
+2027, Baltimore, MD, USA, CCF A)
+- The 53rd Annual International Symposium on Computer Architecture (ISCA
+2027, Atlanta, GA, USA, CCF A)
+- The 22nd European Conference on Computer Systems (EuroSys
+2027, Rabat, Morocco, CCF A)
+- The 33rd IEEE International Symposium on High-Performance Computer Architecture (HPCA
+2027, Salt Lake City, USA, CCF A)
+- The 46th IEEE International Conference on Distributed Computing Systems (ICDCS
+  2026, Soul, South Korea, CCF B)
 - The 45th IEEE International Conference on Distributed Computing Systems (ICDCS
   2025, Glasgow, Scotland, UK, CCF B)
 - The 29th National Conference of Information Storage (NCIS, Guangzhou, 2023)
