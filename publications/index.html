@@ -12,7 +12,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <title>Publications | Shuibing  He</title>
     <meta name="author" content="Shuibing  He">
-    <meta name="description" content="">
+    <meta name="description" content="Publications by categories in reversed chronological order.">
     <meta name="keywords" content="Shuibing He, Zhejiang University, academic-website">
 
 
@@ -102,14 +102,162 @@
 
           <header class="post-header">
             <h1 class="post-title">Publications</h1>
-            <p class="post-description"></p>
+            <p class="post-description">Publications by categories in reversed chronological order.</p>
           </header>
 
           <article>
-            <!-- _pages/publications.md -->
+            <style>
+#pub-filter {
+  width: 420px;
+  padding: 0.45rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ced4da;
+  border-radius: 0.375rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  margin-bottom: 1rem;
+}
+
+#pub-filter:focus {
+  border-color: #86b7fe;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+#pub-filter:hover {
+  border-color: #adb5bd;
+}
+
+mark.pub-highlight {
+  background: #b826b8;
+  color: inherit;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+
+/* 深色标签内部的高亮，强制白底黑字，更醒目 */
+*[style*="background"] mark.pub-highlight,
+.badge mark.pub-highlight,
+.tag mark.pub-highlight {
+  background: #ffffff !important;
+  color: #222 !important;
+}
+</style>
+
+<p><input id="pub-filter" placeholder="Filter publications by conference, author, title..."></p>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const input = document.getElementById('pub-filter');
+  const yearHeaders = Array.from(document.querySelectorAll('.publications h2.year'));
+
+  const groups = [];
+
+  yearHeaders.forEach(h2 => {
+    const ol = h2.nextElementSibling;
+    if (ol && ol.tagName === 'OL' && ol.classList.contains('bibliography')) {
+      const lis = Array.from(ol.querySelectorAll('li'));
+      lis.forEach(li => {
+        li._origHtml = li.innerHTML;
+      });
+      groups.push({ h2, ol, lis });
+    }
+  });
+
+  function escapeRegExp(str) {
+    return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
+  function clearMarks(root) {
+    root.querySelectorAll('mark.pub-highlight').forEach(mark => {
+      const parent = mark.parentNode;
+      parent.removeChild(mark);
+      parent.normalize();
+    });
+  }
+
+  function highlightTextNodes(root, regex) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+    const textNodes = [];
+    let node;
+
+    while (node = walker.nextNode()) {
+      if (node.nodeValue && regex.test(node.nodeValue)) {
+        textNodes.push(node);
+      }
+    }
+
+    textNodes.forEach(textNode => {
+      const parent = textNode.parentNode;
+      const frag = document.createDocumentFragment();
+      let lastIndex = 0;
+      let m;
+
+      while ((m = regex.exec(textNode.nodeValue)) !== null) {
+        if (m.index > lastIndex) {
+          frag.appendChild(document.createTextNode(textNode.nodeValue.slice(lastIndex, m.index)));
+        }
+
+        const mark = document.createElement('mark');
+        mark.className = 'pub-highlight';
+        mark.textContent = m[0];
+        frag.appendChild(mark);
+
+        lastIndex = m.index + m[0].length;
+      }
+
+      if (lastIndex < textNode.nodeValue.length) {
+        frag.appendChild(document.createTextNode(textNode.nodeValue.slice(lastIndex)));
+      }
+
+      parent.replaceChild(frag, textNode);
+    });
+  }
+
+  input.oninput = () => {
+    const kw = input.value.trim();
+
+    groups.forEach(g => {
+      let hasMatch = false;
+
+      g.lis.forEach(li => {
+        clearMarks(li);
+        li.innerHTML = li._origHtml;
+        li.style.removeProperty('display');
+
+        if (!kw) {
+          hasMatch = true;
+          return;
+        }
+
+        const lowerKw = kw.toLowerCase();
+        const text = li.textContent.toLowerCase();
+
+        if (text.includes(lowerKw)) {
+          hasMatch = true;
+
+          try {
+            const regex = new RegExp(escapeRegExp(kw), 'gi');
+            highlightTextNodes(li, regex);
+          } catch (e) {
+            console.warn('Highlight error', e);
+          }
+        } else {
+          li.style.display = 'none';
+        }
+      });
+
+      g.h2.style.display = hasMatch ? '' : 'none';
+      g.ol.style.display = hasMatch ? '' : 'none';
+    });
+  };
+});
+</script>
+
 <div class="publications">
+
   <h2 class="year">2027</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -225,9 +373,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2026</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -767,9 +917,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2025</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -1392,9 +1544,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2024</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -1912,9 +2066,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2023</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -2231,9 +2387,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2022</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -2474,9 +2632,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2021</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -2599,9 +2759,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2020</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -2755,9 +2917,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2019</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -3139,9 +3303,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2018</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -3448,9 +3614,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2017</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -3833,9 +4001,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2016</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -4179,9 +4349,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2015</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -4298,9 +4470,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2014</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -4492,9 +4666,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2013</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -4723,9 +4899,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2012</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -4803,9 +4981,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2011</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -4883,9 +5063,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2010</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -5004,9 +5186,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2009</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -5084,9 +5268,11 @@
       </div>
 </li>
 </ol>
+  </ol>
 
   <h2 class="year">2008</h2>
-  <ol class="bibliography"><li>
+  <ol class="bibliography">
+    <ol class="bibliography"><li>
 <!-- _layouts/bib.html -->
       <div class="row">
         <div class="col-sm-2 abbr"><abbr class="badge">SIGOPS OSR</abbr></div>
@@ -5124,9 +5310,11 @@
         </div>
       </div>
 </li></ol>
+  </ol>
 
   <h2 class="year">2007</h2>
   <ol class="bibliography">
+    <ol class="bibliography">
 <li>
 <!-- _layouts/bib.html -->
       <div class="row">
@@ -5204,7 +5392,7 @@
       </div>
 </li>
 </ol>
-
+  </ol>
 
 </div>
 
@@ -5217,7 +5405,7 @@
     <!-- Footer -->    <footer class="sticky-bottom mt-5">
       <div class="container">
         © Copyright 2026 Shuibing  He. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>.
-Last updated: December 10, 2026.
+Last updated: December 13, 2026.
       </div>
       <!-- <a href="https://www.easycounter.com/">
     <img src="https://www.easycounter.com/counter.php?jindongwang" border="0" alt="Hit Counter"></a> <I>unique
