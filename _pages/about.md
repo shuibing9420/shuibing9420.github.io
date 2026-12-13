@@ -61,7 +61,6 @@ National Working Group on Intelligent Computing Standardization, contributing to
 the development of two national standards and two international standards. He
 also holds more than 50 granted invention patents and 10 software copyrights.
 
-
 His honors and awards include: First-Class Prize for Science and Technology
 Progress of Zhejiang Province (2023, 2024), World Internet Conference Award for
 Pioneering Science and Technology (2025), First Prize for Invention and
