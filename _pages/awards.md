@@ -7,6 +7,7 @@ nav_order: 6
 ---
 
 <!-- ### **Awards** -->
+- National High-Level Leading Talent in Science and Technology Innovation, 2026
 - First Class Award of the 2024 Zhejiang Provincial Science and Technology
   Progress Award, 2025
 - Outstanding Doctoral Dissertation of Zhejiang University, 2025
