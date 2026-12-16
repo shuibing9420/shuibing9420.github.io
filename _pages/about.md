@@ -31,7 +31,7 @@ Research Center under ZJU's National AI Industry-Education Integration
 Innovation Platform.
 
 Driven by the vision of building next-generation AI infrastructure, his research
-spans data-centric architecture, AI systems, memory and storage systems.
+spans data-centric computing architecture, AI systems, memory and storage systems.
 Focusing on novel computing architectures, emerging memory and storage
 technologies, and hardware-software co-design, he aims to break through the
 'memory and storage walls' in large-scale AI computing.
