@@ -26,9 +26,10 @@ Trustworthy Deployment", NSFC Joint Fund, No. U25A20423, Co-PI, 01/2026-12/2029.
 
 **Industry-University-Research Collaborative Projects**
 
+- "Large Model Inference Storage Technologies for Ascend Platforms“, Innovation Research Project of Huawei, PI, 12/2026-12/2027.
 - "Hardware-Software Co-Designed KV Cache System for Long-Context Agent Reasoning", Research Project of Ant Group, PI, 08/2026-08/2027.
-- "Research on KV Cache Reduction Technology for Multimodal Large Model Inference", Research Project of Inspur Data Technology Co., Ltd., PI, 05/2026-05/2027.
-- "Research on Collaborative Optimization Technology of Intelligent Storage and AI Computing Power", Research Project of H3C Technologies Co., Ltd., PI, 03/2026-09/2026.
+- "KV Cache Reduction Technology for Multimodal Large Model Inference", Research Project of Inspur Data Technology Co., Ltd., PI, 05/2026-05/2027.
+- "Collaborative Optimization Technology of Intelligent Storage and AI Computing Power", Research Project of H3C Technologies Co., Ltd., PI, 03/2026-09/2026.
 - "Inference Performance Optimization Based on KV Cache Compression", Research Project of Sugon, PI, 11/2025-09/2026.
 - "Data I/O Performance Optimization for Large Model Training", Research Project of Ant Group, PI, 07/2024-07/2025.
 - "High-Performance GPU Memory Expansion Technology for Large Model Training and Inference", Huawei Innovation Research Project, PI, 01/2024-01/2025.
