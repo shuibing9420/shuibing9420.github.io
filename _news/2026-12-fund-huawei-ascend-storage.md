@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-"Large Model Inference Storage Technologies for Ascend Platforms" has been approved as a Huawei Innovation Research Project. Dr. He serves as the PI.
+*"Large Model Inference Storage Technologies for Ascend Platforms"* has been approved as a Huawei Innovation Research Project. Dr. He serves as the PI.
