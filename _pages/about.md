@@ -23,31 +23,30 @@ Technology](http://www.en.cs.zju.edu.cn/) at [Zhejiang University
 and Computing Systems (ISCS) Laboratory. He is a National High-Level Leading
 Talent in Science and Technology Innovation and serves as Chief Scientist of a
 National Key Research and Development Program project.
-
 He also serves as Deputy Director of the Zhejiang Key Laboratory of Big Data
 Intelligent Computing and the Institute of Computer Architecture and
-Brain-Computer Engineering, and leads the Heterogeneous Computing Infrastructure
+Brain-Computer Engineering.
+<!-- , and leads the Heterogeneous Computing Infrastructure
 Research Center under ZJU's National AI Industry-Education Integration
-Innovation Platform.
+Innovation Platform. -->
 
-Driven by the vision of building next-generation AI infrastructure, his research
+<!-- Driven by the vision of next-generation AI infrastructure, his research
 spans data-centric computing architecture, AI systems, memory and storage systems.
 Focusing on novel computing architectures, emerging memory and storage
 technologies, and hardware-software co-design, he aims to break through the
-'memory and storage walls' in large-scale AI computing.
+'memory and storage walls' in large-scale AI computing. -->
 
-Dr. He has been granted over 30 research projects from various sources,
-including the National Science Foundation of China, the Key Project of the
-National Natural Science Foundation of China‑Regional Innovation Development
-Joint Fund, the National Key Research and Development Program, Major Projects of
-Zhejiang Province, and industry partners including Alibaba, Huawei, Ant Group,
-Sugon, H3C, and Inspur.
+Driven by the vision of next-generation AI infrastructure, Dr. He’s research
+focuses on *intelligent computing systems* and *storage systems* for large-scale
+AI computing, with an emphasis on hardware–software co-design and emerging
+memory and storage technologies to overcome the memory and storage walls.
 
-He has published more than 100 research papers, including nearly 60 papers in
-CCF-A-ranked conferences and journals. His publications have appeared in leading
-venues such as FAST, ASPLOS, MICRO, HPCA, EuroSys, ATC, SC, SIGMOD, VLDB, TOCS, TC,
-TPDS, TOS, and TKDE. Open-source software and research artifacts from his group
-are available at  [ISCS-ZJU-code](https://github.com/ISCS-ZJU).
+He has led over 30 projects funded by NSFC, the National Key R&D Program of
+China, Zhejiang Province, and industry partners such as Alibaba, Huawei, Ant
+Group, Sugon, H3C, and Inspur. He has published over 100 papers, including
+nearly 60 in CCF-A venues, such as FAST, ASPLOS, MICRO, HPCA, EuroSys, ATC, SC,
+SIGMOD, VLDB, TOCS, TC, TPDS, TOS, and TKDE. His group’s open-source artifacts
+are available at [ISCS-ZJU-code](https://github.com/ISCS-ZJU).
 
 Dr. He serves as an Associate Editor of *IEEE Transactions on Computers (TC)*
 and *IEEE Transactions on Parallel and Distributed Systems (TPDS)*, and as an
