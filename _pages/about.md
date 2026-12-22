@@ -36,8 +36,8 @@ Focusing on novel computing architectures, emerging memory and storage
 technologies, and hardware-software co-design, he aims to break through the
 'memory and storage walls' in large-scale AI computing. -->
 
-Dr. He’s research focuses on *intelligent computing systems* and *storage
-systems* for large-scale AI infrastructure, leveraging computing–storage
+Dr. He’s research focuses on *intelligent computing systems*, *memory and storage
+systems*, and *computer architecture* for large-scale AI infrastructure, leveraging computing–storage
 integration, emerging memory and storage technologies, and hardware–software
 co-design to overcome the memory and storage walls.
 
