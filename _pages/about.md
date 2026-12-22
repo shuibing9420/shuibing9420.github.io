@@ -36,10 +36,10 @@ Focusing on novel computing architectures, emerging memory and storage
 technologies, and hardware-software co-design, he aims to break through the
 'memory and storage walls' in large-scale AI computing. -->
 
-Driven by the vision of next-generation AI infrastructure, Dr. He’s research
-focuses on *intelligent computing systems* and *storage systems* for large-scale
-AI computing, with an emphasis on hardware–software co-design and emerging
-memory and storage technologies to overcome the memory and storage walls.
+Dr. He’s research focuses on *intelligent computing systems* and *storage
+systems* for large-scale AI infrastructure, leveraging computing–storage
+integration, emerging memory and storage technologies, and hardware–software
+co-design to overcome the memory and storage walls.
 
 He has led over 30 projects funded by NSFC, the National Key R&D Program of
 China, Zhejiang Province, and industry partners such as Alibaba, Huawei, Ant
@@ -55,10 +55,24 @@ as Program Chair of NAS 2024 and General Chair of ChinaSys 2024. He has also
 served on the Technical Program Committees of leading international conferences,
 including OSDI, ISCA, HPCA, and EuroSys.
 
-He serves as Convener of the Intelligent Computing Cluster Subgroup of the
+He has contributed to two national and two international standards and holds
+over 50 invention patents and 10 software copyrights. His awards include the
+Zhejiang Provincial First-Class Prize for Science and Technology Progress (2023,
+2024), the World Internet Conference Award for Pioneering Science and Technology
+(2025), the China Invention Association First Prize for Invention and
+Entrepreneurship Achievements (2025), and the Computing Power China Annual
+Breakthrough Achievement Award (2025).
+
+He has supervised students to top results in the ASC Student Supercomputer
+Challenge and the National University Information Storage Technology
+Competition. His group has also received the ACM ChinaSys Award and the Zhejiang
+University Excellent Doctoral Dissertation Award, with alumni selected for
+programs including the Ant Star Program and Tencent Azure Cloud Program.
+
+<!-- He serves as Convener of the Intelligent Computing Cluster Subgroup of the
 National Working Group on Intelligent Computing Standardization, contributing to
 the development of two national standards and two international standards. He
-also holds more than 50 granted invention patents and 10 software copyrights.
+holds over 50 granted invention patents and 10 software copyrights.
 
 His honors and awards include: First-Class Prize for Science and Technology
 Progress of Zhejiang Province (2023, 2024), World Internet Conference Award for
@@ -71,4 +85,4 @@ Challenge and the National University Information Storage Technology
 Competition. His group members have also received the ACM ChinaSys and Zhejiang
 University Excellent Doctoral Dissertation Awards. Several alumni have been
 recognized through competitive industry talent programs, including the Ant Star
-Program and Tencent Azure Cloud Program.
+Program and Tencent Azure Cloud Program. -->
